@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>My Task List | EdBytes Milestone 3</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <p class="eyebrow">EDBYTES · MILESTONE 3</p>
+      <h1>My task list<span>.</span></h1>
+      <p class="intro">A simple space to organise your next steps. Add a task, keep moving, and your list will be here when you return.</p>
+    </header>
+
+    <section class="panel" aria-labelledby="add-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">PLAN YOUR DAY</p>
+          <h2 id="add-heading">Add a task</h2>
+        </div>
+        <span class="step-mark">01</span>
+      </div>
+      <form id="form" class="task-form">
+        <label class="sr-only" for="text">Task description</label>
+        <input id="text" name="task" type="text" maxlength="200"
+               placeholder="e.g. Practise JavaScript arrays" autocomplete="off"
+               aria-describedby="message">
+        <button class="add-button" type="submit"><span aria-hidden="true">＋</span> Add task</button>
+      </form>
+      <p id="message" class="message" role="status" aria-live="polite">Your tasks are saved in this browser.</p>
+    </section>
+
+    <section class="panel list-panel" aria-labelledby="list-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR WORKSPACE</p>
+          <h2 id="list-heading">Tasks <span id="count" class="count">0</span></h2>
+        </div>
+        <span class="step-mark">02</span>
+      </div>
+      <ul id="list" class="task-list" aria-label="Your tasks"></ul>
+      <div id="empty" class="empty-state">
+        <span class="empty-icon" aria-hidden="true">✓</span>
+        <p class="empty-title">Nothing on the list yet</p>
+        <p>Add your first task above and it will appear here.</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>Built with HTML, CSS &amp; JavaScript</span>
+      <span>EdBytes · Full Stack Development</span>
+    </footer>
+  </main>
+</body>
+</html>
